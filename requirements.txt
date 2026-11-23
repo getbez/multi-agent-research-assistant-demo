@@ -1,0 +1,19 @@
+langchain==1.4.9
+langchain-core==1.7.6
+langchain-openai==1.7.4
+langchain-google-genai
+duckduckgo-search==8.1.1
+requests==2.34.2
+tavily-python #for internet search
+python-dotenv>=1.0.0
+langsmith >= 0.1.99
+langchain-tavily==0.2.18
+streamlit>=1.0.0
+
+beautifulsoup4>=4.12.0
+readability-lxml
+trafilatura
+requests>=2.31.0
+lxml>=5.0.0
+
+
